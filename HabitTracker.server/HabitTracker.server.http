@@ -1,0 +1,6 @@
+@HabitTracker.server_HostAddress = http://localhost:5129
+
+GET {{HabitTracker.server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
